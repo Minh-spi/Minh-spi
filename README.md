@@ -43,53 +43,101 @@ My interests include:
 
 I enjoy working on projects that connect technical solutions with practical business needs.
 
-## 🚀 Featured Projects
 
-### 1. Social Media Analytics & Performance Dashboard
+<!-- HEADER: Animated wave banner -->
+<div align="center">
 
-[![Repository](https://img.shields.io/badge/Explore-Repository-181717?style=flat&logo=github)](https://github.com/Minh-spi/Social-Media-Marketing-Analytics-Pipeline-Performance-Dashboard)
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:10172A,50:164E63,100:312E81&height=190&section=header&text=Minh-spi&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Curious%20Mind.%20Creative%20Solutions.&descAlignY=60&descSize=16"/>
 
-An analytics project exploring social media performance across multiple platforms and markets.
+<!-- TYPING ANIMATION -->
+<a href="https://github.com/Minh-spi">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=22D3EE&center=true&vCenter=true&width=650&lines=Hello%2C+I'm+Minh+%F0%9F%91%8B;Exploring+Data+%26+Technology;Building+things+with+Python+%26+SQL;Turning+ideas+into+real+projects" alt="Typing SVG"/>
+</a>
 
-- Processed and analyzed **5,600 records** across 6 platforms and 8 markets.
-- Investigated engagement patterns and identified performance differences between content categories.
-- Built an interactive dashboard with 4 analytical modules for KPI monitoring, performance exploration, problem diagnosis, and experiment recommendations.
+<br/>
 
-**Tech Stack:** `Python` `Pandas` `Excel` `Plotly Dash`
+<img src="https://img.shields.io/badge/Focus-Data%20%26%20Technology-164E63?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Based%20in-Da%20Nang-312E81?style=for-the-badge"/>
 
-### 2. Multi-channel E-Logistics Solution – Beanora
-
-[![Odoo Demo](https://img.shields.io/badge/Explore-Odoo_Demo-714B67?style=flat&logo=odoo&logoColor=white)](https://edu-beanora.odoo.com/odoo)
-
-An academic project designing an integrated e-logistics workflow for a multi-channel retail business.
-
-- Designed To-Be business processes using BPMN 2.0.
-- Configured product catalogs, product variants, SKU classification, and reordering rules in Odoo 18.
-- Set up website and POS order flows with corresponding inventory locations.
-
-**Tech Stack:** `Odoo 18` `BPMN 2.0`
-
-### 3. Real Estate Data Integration & Analytics Platform
-
-An academic project integrating real estate listings with geographic, land-use planning, and transportation data.
-
-- Developed Python scripts to collect and standardize real estate listing data from multiple sources.
-- Integrated GIS datasets using spatial operations, including Spatial Join.
-- Designed a Star Schema data warehouse on BigQuery and built an ELT pipeline on Google Cloud Platform for Power BI analysis.
-
-**Tech Stack:** `Python` `SQL` `BigQuery` `Google Cloud Platform` `GIS` `Power BI`
+</div>
 
 ---
 
-## 🛠️ Technical Skills
+<!-- ABOUT -->
+<div align="center">
 
-| Category | Technologies |
-|---|---|
-| Programming | Python, SQL |
-| Data Analysis | Pandas, Excel, Power BI, Plotly Dash |
-| Data Engineering | BigQuery, Google Cloud Platform, ELT |
-| Business Systems | Odoo 18, BPMN 2.0 |
-| Other | GIS, Git, Google Workspace |
+### `> whoami`
+
+Just a curious learner exploring the intersection of  
+**Data · Technology · Business**
+
+</div>
+
+<!-- TECH STACK -->
+<div align="center">
+
+### `> tools_i_use`
+
+<img src="https://skillicons.dev/icons?i=python,mysql,git,github,gcp,vscode&theme=dark"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/Power%20BI-Analytics-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
+<img src="https://img.shields.io/badge/Odoo-ERP-714B67?style=flat-square&logo=odoo&logoColor=white"/>
+<img src="https://img.shields.io/badge/Plotly-Dashboard-3F4F75?style=flat-square&logo=plotly&logoColor=white"/>
+
+</div>
+
+---
+
+<!-- PROJECTS -->
+<div align="center">
+
+### `> explore_my_work`
+
+</div>
+
+<table align="center">
+<tr>
+<td width="50%" align="center">
+
+**Social Media Analytics**
+
+[View Repository ↗](https://github.com/Minh-spi/Social-Media-Marketing-Analytics-Pipeline-Performance-Dashboard)
+
+`Python` · `Pandas` · `Plotly Dash`
+
+</td>
+<td width="50%" align="center">
+
+**E-Logistics – Beanora**
+
+[View Demo ↗](https://edu-beanora.odoo.com/odoo)
+
+`Odoo 18` · `BPMN 2.0`
+
+</td>
+</tr>
+</table>
+
+<!-- CONNECT -->
+<div align="center">
+
+### `> let's_connect`
+
+<a href="mailto:nguyenvanminh.080905@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-22D3EE?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+<a href="https://github.com/Minh-spi">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github"/>
+</a>
+
+<br/><br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:312E81,50:164E63,100:10172A&height=100&section=footer"/>
+
+</div>
+
 
 ## 📫 Contact
 
