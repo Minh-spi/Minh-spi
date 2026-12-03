@@ -138,13 +138,6 @@ Just a curious learner exploring the intersection of
 
 </div>
 
-
-## 📫 Contact
-
-- **Email:** nguyenvanminh.080905@gmail.com
-- **LinkedIn:** [linkedin.com/in/minh-nguyenvan](https://www.linkedin.com/in/minh-nguyenvan/)
-- **GitHub:** [github.com/Minh-spi](https://github.com/Minh-spi)
-
 <div align="center">
 
 *Thanks for visiting my profile!*
