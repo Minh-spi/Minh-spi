@@ -1,4 +1,3 @@
-## Hi there 👋
 
 <!--
 **Minh-spi/Minh-spi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -13,7 +12,7 @@ Here are some ideas to get you started:
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
--->
+
 
 <div align="center">
 
@@ -29,19 +28,8 @@ Here are some ideas to get you started:
 
 </div>
 
----
+--->
 
-## 👋 About Me
-
-I'm a **Data Science student** at the University of Economics – The University of Danang, interested in applying data and technology to solve business problems.
-
-My interests include:
-
-- **Data Analytics:** Exploring data, identifying patterns, and supporting business decisions.
-- **Data Engineering:** Building data pipelines, integrating data sources, and designing data warehouses.
-- **Business Operations:** Understanding business processes, e-commerce operations, and inventory management.
-
-I enjoy working on projects that connect technical solutions with practical business needs.
 
 
 <!-- HEADER: Animated wave banner -->
@@ -72,6 +60,17 @@ Just a curious learner exploring the intersection of
 **Data · Technology · Business**
 
 </div>
+## 👋 About Me
+
+I'm a **Data Science student** at the University of Economics – The University of Danang, interested in applying data and technology to solve business problems.
+
+My interests include:
+
+- **Data Analytics:** Exploring data, identifying patterns, and supporting business decisions.
+- **Data Engineering:** Building data pipelines, integrating data sources, and designing data warehouses.
+- **Business Operations:** Understanding business processes, e-commerce operations, and inventory management.
+
+I enjoy working on projects that connect technical solutions with practical business needs.
 
 <!-- TECH STACK -->
 <div align="center">
