@@ -60,7 +60,6 @@ Just a curious learner exploring the intersection of
 **Data · Technology · Business**
 
 </div>
-## 👋 About Me
 
 I'm a **Data Science student** at the University of Economics – The University of Danang, interested in applying data and technology to solve business problems.
 
