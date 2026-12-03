@@ -61,32 +61,46 @@ Just a curious learner exploring the intersection of
 
 </div>
 
-I'm a **Data Science student** at the University of Economics – The University of Danang, interested in applying data and technology to solve business problems.
+I'm a **Data Science student** at the University of Economics – The University of Danang, interested in applying data and technology to improve business operations.
 
-My interests include:
+My areas of interest include:
 
-- **Data Analytics:** Exploring data, identifying patterns, and supporting business decisions.
-- **Data Engineering:** Building data pipelines, integrating data sources, and designing data warehouses.
-- **Business Operations:** Understanding business processes, e-commerce operations, and inventory management.
+- **E-commerce Operations:** Understanding product management, inventory control, order processing, and multi-channel operations.
+- **Data Analytics:** Analyzing business performance, identifying patterns, and turning data into actionable insights.
+- **E-Logistics:** Exploring how technology and integrated processes support efficient order fulfillment and inventory management.
 
-I enjoy working on projects that connect technical solutions with practical business needs.
+I enjoy connecting data-driven thinking with practical business processes to identify problems, improve operations, and support better decisions.
+
 
 <!-- TECH STACK -->
 <div align="center">
 
 ### `> tools_i_use`
 
-<img src="https://skillicons.dev/icons?i=python,mysql,git,github,gcp,vscode&theme=dark"/>
+**Data & Analytics**
 
-<br/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white"/>
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
+<img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white"/>
+<img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white"/>
 
-<img src="https://img.shields.io/badge/Power%20BI-Analytics-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
-<img src="https://img.shields.io/badge/Odoo-ERP-714B67?style=flat-square&logo=odoo&logoColor=white"/>
-<img src="https://img.shields.io/badge/Plotly-Dashboard-3F4F75?style=flat-square&logo=plotly&logoColor=white"/>
+**E-commerce & Process**
+
+<img src="https://img.shields.io/badge/Odoo-714B67?style=flat-square&logo=odoo&logoColor=white"/>
+<img src="https://img.shields.io/badge/BPMN%202.0-555555?style=flat-square&logo=diagramsdotnet&logoColor=white"/>
+<img src="https://img.shields.io/badge/Google%20Workspace-4285F4?style=flat-square&logo=googleworkspace&logoColor=white"/>
+
+**Development & Cloud**
+
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white"/>
+<img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white"/>
 
 </div>
 
----
 
 <!-- PROJECTS -->
 <div align="center">
