@@ -35,7 +35,7 @@ Here are some ideas to get you started:
 <!-- HEADER: Animated wave banner -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:10172A,50:164E63,100:312E81&height=190&section=header&text=Minh-spi&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Curious%20Mind.%20Creative%20Solutions.&descAlignY=60&descSize=16"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:10172A,50:164E63,100:312E81&height=190&section=header&text=Nguyễn Văn Minh&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Curious%20Mind.%20Creative%20Solutions.&descAlignY=60&descSize=16"/>
 
 <!-- TYPING ANIMATION -->
 <a href="https://github.com/Minh-spi">
